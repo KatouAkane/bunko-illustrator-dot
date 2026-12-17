@@ -1,0 +1,104 @@
+{
+  "schema_version": "1.0.0",
+  "book_id": "sample-book",
+  "book_title": "海街摄影部合成示例卷",
+  "art_direction": {
+    "primary_engine": "illustrious_sdxl",
+    "fallback_engine": "pure_comfy_colab_l4",
+    "global_quality_tags": "masterpiece, best quality, official art, light novel cover style, clean crisp lineart, delicate cel shading, soft natural lighting, shizuoka coastal town atmosphere",
+    "bunko_mono_style_tags": "monochrome, greyscale, light novel illustration, manga ink lineart, delicate screentones, high contrast clean white background, crosshatching",
+    "negative_tags": "text, watermark, signature, kanji, letters, logo, speech bubble, 3d render, photorealistic, bad anatomy, extra fingers, mutated hands, blurry, oversaturated"
+  },
+  "characters": [
+    {
+      "id": "hayakawa_sumino",
+      "name_zh": "示例女主 A",
+      "name_en": "Heroine A",
+      "role": "2年A班年级委员 · 摄影部示例角色",
+      "immutable_identity_tags": "1girl, solo_focus, 17yo japanese high school girl, long straight black hair, neat bangs, hair tucked behind left ear, clear deep navy-violet eyes, poised cool beauty, dignified posture, slender build",
+      "palette_hex": {
+        "hair": "#1C202B",
+        "eyes": "#3A466B",
+        "cardigan": "#D8DCE3",
+        "ribbon": "#1F2E4D"
+      },
+      "outfits": {
+        "summer_uniform": "white short-sleeve collared school shirt, neat navy ribbon tie, light grey thin knit cardigan buttoned partway, quarter-folded cream memo card peeking from cardigan pocket, navy pleated skirt, black loafers",
+        "hoodie_disguise": "oversized washed light-grey pullover hoodie, hood pulled low, navy school skirt hem visible, dark canvas shoulder bag",
+        "weekend_mishima": "washed pale-grey cotton-linen long-sleeve shirt, dark grey waterproof camera messenger bag strapped diagonally across chest, modest navy midi skirt, white canvas sneakers, pale-blue plaid handkerchief"
+      },
+      "signature_expressions": ["poised_committee_neutral", "camera_protective_flustered_blush", "serious_calculator_bargaining", "sunset_gentle_relief"],
+      "locked_ref_image": null
+    },
+    {
+      "id": "serizawa_saku",
+      "name_zh": "示例男主 B",
+      "name_en": "Protagonist B",
+      "role": "2年C班归宅部 · 器物修缮示例角色",
+      "immutable_identity_tags": "1boy, 17yo japanese high school boy, short slightly messy dark brown hair, calm sharp observant dark eyes, lean average height, relaxed low-energy posture, nimble craftsman hands",
+      "palette_hex": {
+        "hair": "#2E2622",
+        "eyes": "#38302C",
+        "apron": "#2B3A4A"
+      },
+      "outfits": {
+        "shopkeeper_afterschool": "unbuttoned white school shirt sleeves rolled to forearm, dark navy canvas shopkeeper work apron, dark trousers",
+        "school_commute": "kanuki high summer white collared shirt, dark trousers, worn canvas school bag"
+      },
+      "signature_expressions": ["deadpan_appraiser", "calculator_scheming_smirk", "awkward_averted_gaze"],
+      "locked_ref_image": null
+    },
+    {
+      "id": "kakita_nao",
+      "name_zh": "示例学妹 C",
+      "name_en": "Junior C",
+      "role": "1年E班美术特长生 · 美术社示例角色",
+      "immutable_identity_tags": "1girl, 15yo japanese high school girl, chestnut brown short side-ponytail, bright expressive amber eyes, energetic puppy-like aura, slightly shorter stature",
+      "palette_hex": {
+        "hair": "#7A4B32",
+        "eyes": "#B87333",
+        "portfolio_bag": "#1E2226"
+      },
+      "outfits": {
+        "school_art_courier": "summer school uniform shirt, navy ribbon, gripping backpack strap adjusters with both hands, carrying bulging black A2 waterproof art portfolio bag",
+        "weekend_denim": "denim overalls over striped tee, backpack"
+      },
+      "signature_expressions": ["panicked_apology_teary", "scheming_thumbs_up_revived", "crouching_against_wall"],
+      "locked_ref_image": null
+    },
+    {
+      "id": "kunou_shiho",
+      "name_zh": "示例学姐 D",
+      "name_en": "Senpai D",
+      "role": "2年B班学生会会计 · 学生会示例角色",
+      "immutable_identity_tags": "1girl, 17yo japanese high school girl, medium-length straight dark hair with clean bob-cut ends, composed half-lidded dark grey eyes, impeccable straight posture, zero wasted movement",
+      "palette_hex": {
+        "hair": "#23272E",
+        "eyes": "#4A525D",
+        "brass_clipboard": "#B58E3E"
+      },
+      "outfits": {
+        "student_council_patrol": "neatly buttoned school uniform blazer/shirt, holding antique patina brass inspection clipboard and 0.38mm black ballpoint pen, washed off-white canvas tote bag with supermarket stamp card corner peeking from side pocket"
+      },
+      "signature_expressions": ["zero_inflection_audit", "subtle_pause_inspecting_brass"],
+      "locked_ref_image": null
+    }
+  ],
+  "signature_props": [
+    {
+      "id": "silver_halide_slr",
+      "name": "复古机械银盐单反与大光圈定焦镜头（示例器物）",
+      "visual_tags": "vintage 1970s silver-and-black all-metal 35mm mechanical SLR camera, slight brassing on top prism edges, large-aperture 55mm f/1.2 metal prime lens with warm amber-violet multicoating reflection, worn leather wrist strap"
+    },
+    {
+      "id": "shioji_backroom_desk",
+      "name": "木质修缮工作台与暖光鹅颈台灯（示例场景）",
+      "visual_tags": "narrow 60cm wooden workbench in cramped antique shop backroom, low warm-yellow gooseneck desk lamp, matte black velvet photography cloth, large-button desktop calculator, tin biscuit cash box, micro polishing wheel"
+    },
+    {
+      "id": "showa_brass_compass",
+      "name": "复古船用黄铜液体罗经（示例器物）",
+      "visual_tags": "vintage Showa maritime brass gimbaled liquid compass inside aged teakwood box with brass corner brackets and dark green velvet lining, crystal clear damping fluid"
+    }
+  ]
+}

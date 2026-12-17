@@ -1,0 +1,12 @@
+{
+  "name": "bunko-illustrator",
+  "displayName": "Bunko Illustrator · 潮路文库原画与双模插画工坊",
+  "version": "0.2.0",
+  "description": "面向日本轻小说创作的原画设定、日轻黑白网点与全彩 CG 双模插画及文库装帧插件，深度互通 Comfy 积木工坊（RX 9070 XT 16G 防死锁红线与 644+ 双语词库）并一键织入 EPUB 3.0 文库本。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "读取本书 bible 角色设定编译 visual_dna.json，生成主角标准三视图原画设定卡与 Comfy 积木工坊安全配方",
+    "用已锁脸的原画参考图生成第一卷双模插画（黑白网点文库版 + 全彩连载 CG 版），并自动织入 publish_vol01.json 重编 EPUB",
+    "将本书已确认的多角度角色原画打包导出为云端 ai-toolkit 规范的角色 LoRA 训练集与审批预检单"
+  ]
+}

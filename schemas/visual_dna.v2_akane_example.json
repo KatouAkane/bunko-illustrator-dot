@@ -1,0 +1,230 @@
+{
+  "schema_version": "2.0.0",
+  "book_id": "sample-book",
+  "book_title": "海风透明淡彩合成示例卷",
+  "book_subtitle": "日轻文库双模插画测试样板",
+  "custom_style_manifesto": {
+    "style_name": "茜色文库·海风透明淡彩×琥珀戏眼作画风 (Akane Bunko Airy Watercolor & Sakuga Style)",
+    "isolation_policy": "一书一专属画风 + 双王牌 2.7K 母版 (2048x2720) + 边产边炼私有 LoRA 飞轮：主力采用 NoobAI-XL V-Pred 1.0 守住日系水彩铅笔作画感并炼私有 akane_bunko_watercolor_v1.safetensors，副核并装新一代 DiT 模型 Neta Lumina (16通道超清VAE + Gemma-2 空间语义) 攻坚复杂双主角互动构图。",
+    "four_pillars": [
+      "1. 50% 冷压水彩纸呼吸留白：严禁 AI 满铺堆砌背景杂物与高饱和暖橙滤镜，保持 45%~55% 水彩纸自然晕白与海风冰青/象牙暖白克制冷调",
+      "2. 唯一戏眼琥珀/茜色点彩：大基调素净清透，每幅画仅在唯一核心故事戏眼器物（如老单反镜片镀膜、黄铜灯芯或斜阳一角）点入一抹温润琥珀/茜色银盐光斑",
+      "3. 真人原画铅笔手癖与水彩湿晕（作画感）：禁用 4x-AnimeSharp 铁丝线与 hiten 软喷枪，保留原画铅笔起收笔飞白、受光破线、水彩湿画法水渍毛边及写意器物同支笔概括",
+      "4. 有重力支点的抓拍生活演技（芝居）：拒绝 looking at viewer 影楼立牌摆拍，人物须有真实物理倚靠支点（如双肘平搁木窗台）与不自知的微表情生活毛边；五官锁死平直清冷上睑、下睫细点与薄抿唇"
+    ]
+  },
+  "art_direction": {
+    "primary_engine": "illustrious_sdxl",
+    "fallback_engine": "pure_comfy_colab_l4",
+    "global_quality_tags": "very awa, masterpiece, best quality, newest, year 2024, highres, safe, light novel illustration, (artist:oguchi:0.54), (artist:ask \\(askzy\\):0.42), (artist:loundraw:0.40), (artist:fuumi:0.32), traditional media, faux traditional media, watercolor (medium), transparent watercolor, soft watercolor wash, wet on wet watercolor bleed, colored pencil (medium), natural pencil lineart, varying line weight, sketching, bright airy lighting, high key lighting, pastel colors, porcelain fair skin, minimalist background, clean watercolor paper negative space, candid natural acting, single warm amber focal accent",
+    "bunko_mono_style_tags": "monochrome, greyscale, light novel illustration, natural hand-drawn pencil and ink lineart, varying line weight, delicate 45-degree manga screentones, generous pure clean white paper negative space, expressive vintage prop sketching",
+    "negative_tags": "text, watermark, signature, artist name, autograph, cursive, handwriting, kanji, letters, numbers, logo, brand name, speech bubble, sweat, sweatdrop, water drop, huge camera, oversized object, 3d, cgi, digital art, plastic, glossy, glossy skin, shiny skin, smooth skin, airbrushed, vector, clean lines, clean lineart, blurry, bokeh, depth of field, cluttered, busy background, heavy shadows, dark brown mud, looking at viewer stiff pose, round chubby babyface, loli, retro 1980s, bad anatomy, bad hands, extra fingers, missing fingers, lowres, worst quality",
+    "hand_biometrics_matrix": {
+      "anti_blur_partition_law": "Large surfaces & background use wet-on-wet watercolor wash; hands & eyes MUST be cropped at 2.4x~2.6x zoom into a dedicated 1024x1024 frame, stripping all wet-bleed/blur tokens and switching to sharpened warm dark-sepia colored-pencil contour lines, clear inter-finger separation gaps, subtle fingernail arc highlights, and faint fingertip warmth.",
+      "archetypes": {
+        "teen_girl_slender_15": {
+          "applies_to": ["hayakawa_sumino", "sasaki_rin"],
+          "hand_to_face_ratio": [0.72, 0.75],
+          "finger_width_to_length": [0.17, 0.19],
+          "real_ref_finger_slimming_factor": 0.83,
+          "anatomy_notes": "Petite delicate 15yo heroine hands: 15%~18% slimmer than adult photo hands, soft gradual taper from base to rounded fingertip, zero coarse knuckle bulges, natural 1+2+1 middle-ring finger grouping."
+        },
+        "teen_girl_petite_15": {
+          "applies_to": ["kakita_nao"],
+          "hand_to_face_ratio": [0.70, 0.73],
+          "finger_width_to_length": [0.17, 0.19],
+          "real_ref_finger_slimming_factor": 0.82,
+          "anatomy_notes": "Compact lively art-student hands suited for gripping stylus and portfolio straps."
+        },
+        "teen_girl_tall_senpai_16": {
+          "applies_to": ["kunou_shiho"],
+          "hand_to_face_ratio": [0.75, 0.78],
+          "finger_width_to_length": [0.165, 0.185],
+          "real_ref_finger_slimming_factor": 0.84,
+          "anatomy_notes": "Graceful slightly longer senpai fingers with poised slender taper."
+        },
+        "teen_boy_lean_craftsman_15": {
+          "applies_to": ["serizawa_saku", "watanabe_yuta"],
+          "hand_to_face_ratio": [0.80, 0.85],
+          "finger_width_to_length": [0.20, 0.22],
+          "real_ref_finger_slimming_factor": 0.94,
+          "anatomy_notes": "Lean 15yo boy hands with distinct wrist ulna bone and clean phalanx structure without bulky adult thickness."
+        },
+        "mature_master_craftsman": {
+          "applies_to": ["serizawa_kengo", "sato_genichiro"],
+          "hand_to_face_ratio": [0.84, 0.90],
+          "finger_width_to_length": [0.24, 0.27],
+          "real_ref_finger_slimming_factor": 1.00,
+          "anatomy_notes": "Sturdy broad craftsman palms with pronounced knuckle joints and seasoned skin texture."
+        }
+      }
+    }
+  },
+  "characters": [
+    {
+      "id": "hayakawa_sumino",
+      "name_zh": "示例女主 A",
+      "name_en": "Heroine A",
+      "role": "高一A班校园摄影师 · 合成示例角色",
+      "immutable_identity_tags": "1girl, solo_focus, 15yo japanese high school freshman girl, long straight natural black hair, neat bangs, left side hair tucked behind ear, clear deep navy-violet eyes, poised upright posture, calm dignified expression, slender build",
+      "palette_hex": {
+        "hair": "#1C202B",
+        "eyes": "#3A466B",
+        "cardigan": "#D8DCE3",
+        "lens_amber": "#D4883A"
+      },
+      "outfits": {
+        "summer_uniform": "white short-sleeve collared school shirt, neat deep-navy ribbon tie, light warm-grey thin knit cardigan, navy pleated skirt, black loafers, vintage all-metal SLR camera strap across shoulder",
+        "hoodie_visit": "oversized washed pale-grey zip hoodie with hood down around collar, school navy ribbon peeking out, dark canvas school bag",
+        "weekend_mishima": "clean pale-blue cotton-linen long-sleeve shirt, dark grey waterproof camera messenger bag strapped diagonally across chest, modest navy midi skirt, white canvas sneakers, folded pale-blue plaid handkerchief"
+      },
+      "signature_expressions": ["poised_freshman_rep_calm", "camera_protective_ear_blush", "focused_viewfinder_lighting", "sunset_breakwater_soft_smile"],
+      "locked_ref_image": "projects/sample-book/assets/illust/vol01/heroine_locked_master_2720p.jpg"
+    },
+    {
+      "id": "serizawa_saku",
+      "name_zh": "示例男主 B",
+      "name_en": "Protagonist B",
+      "role": "高一C班器物修缮生 · 合成示例角色",
+      "immutable_identity_tags": "1boy, 15yo japanese high school freshman boy, short slightly tousled dark brown hair, calm observant warm-brown eyes, lean build, relaxed unpretentious posture, expressive craftsman hands",
+      "palette_hex": {
+        "hair": "#2E2622",
+        "eyes": "#4A3B32",
+        "apron": "#243648"
+      },
+      "outfits": {
+        "shopkeeper_afterschool": "white school shirt with sleeves rolled neatly to forearm, deep indigo canvas craftsman work apron with small brass screwdriver in chest pocket, dark trousers, chamois polishing cloth in hand",
+        "school_commute": "kanuki high summer white collared shirt, top button relaxed, dark trousers, worn canvas shoulder bag"
+      },
+      "signature_expressions": ["calm_craftsman_focus", "wry_calculator_banter", "flustered_averting_eyes"],
+      "locked_ref_image": null
+    },
+    {
+      "id": "kakita_nao",
+      "name_zh": "示例学妹 C",
+      "name_en": "Junior C",
+      "role": "高一E班美术特长生 · 合成示例角色",
+      "immutable_identity_tags": "1girl, 15yo japanese high school freshman girl, chestnut brown short side-ponytail, bright lively amber-brown eyes, energetic slightly forward-leaning posture, expressive eyebrows, petite build",
+      "palette_hex": {
+        "hair": "#7A4B32",
+        "eyes": "#B87333",
+        "portfolio_bag": "#1E2226"
+      },
+      "outfits": {
+        "school_art_student": "summer white school uniform shirt, navy ribbon, carrying large black A2 waterproof art portfolio bag, hands gripping backpack strap adjusters",
+        "weekend_casual": "denim overalls over cream striped tee, canvas sneakers"
+      },
+      "signature_expressions": ["teary_comic_panic", "instant_revival_grin", "meek_salute_before_hayakawa"],
+      "locked_ref_image": null
+    },
+    {
+      "id": "kunou_shiho",
+      "name_zh": "示例学姐 D",
+      "name_en": "Senpai D",
+      "role": "高二B班学生会会计学姐 · 合成示例角色",
+      "immutable_identity_tags": "1girl, 16yo japanese high school sophomore senpai girl, medium-length straight dark hair with clean sharp ends, composed cool dark-slate eyes, graceful upright senpai aura",
+      "palette_hex": {
+        "hair": "#23272E",
+        "eyes": "#4A525D",
+        "brass_clipboard": "#B58E3E"
+      },
+      "outfits": {
+        "student_council_senpai": "crisp high school uniform shirt with sophomore navy vest, holding antique patina brass clipboard under arm, washed off-white canvas tote bag with pharmacy stamp card corner peeking out"
+      },
+      "signature_expressions": ["composed_senpai_gaze", "gentle_curiosity_at_antique_brass"],
+      "locked_ref_image": null
+    },
+    {
+      "id": "serizawa_kengo",
+      "name_zh": "示例匠人 E",
+      "name_en": "Craftsman E",
+      "role": "46岁修缮匠人 · 合成示例配角",
+      "immutable_identity_tags": "1boy, mature_male, 46yo japanese antique shop owner father, short wavy salt-and-pepper dark hair, light stubble beard, sharp warm eyes, sturdy craftsman hands",
+      "palette_hex": {
+        "hair": "#333538",
+        "vest": "#5A4D3F",
+        "glasses_cord": "#8C6239"
+      },
+      "outfits": {
+        "shop_owner_casual": "olive-brown utility work vest over rolled-sleeve henley shirt, reading glasses hanging on cord around neck"
+      },
+      "signature_expressions": ["laidback_angler_grin", "sharp_antique_master_nod"],
+      "locked_ref_image": null
+    },
+    {
+      "id": "watanabe_yuta",
+      "name_zh": "示例同桌 F",
+      "name_en": "Classmate F",
+      "role": "高一C班棒球部同桌 · 合成示例配角",
+      "immutable_identity_tags": "1boy, 15yo japanese high school boy, short sporty black hair, cheerful open grin, athletic build, tanned healthy skin",
+      "palette_hex": {
+        "hair": "#222428",
+        "eyes": "#4B3A2F"
+      },
+      "outfits": {
+        "school_baseball_friend": "summer white school shirt, sporty wristwatch, holding yakisoba bread wrapper"
+      },
+      "signature_expressions": ["cheerful_banter_grin", "exaggerated_lunch_hunger"],
+      "locked_ref_image": null
+    },
+    {
+      "id": "sasaki_rin",
+      "name_zh": "示例同班 G",
+      "name_en": "Classmate G",
+      "role": "高一A班同班友人 · 合成示例配角",
+      "immutable_identity_tags": "1girl, 15yo japanese high school girl, shoulder-length soft wavy light-chestnut hair, small hairclip, stylish lively eyes, friendly modern schoolgirl vibe",
+      "palette_hex": {
+        "hair": "#8A5B42",
+        "eyes": "#704A38"
+      },
+      "outfits": {
+        "summer_uniform_stylish": "kanuki high summer shirt and navy ribbon, beige knit vest, cute charm on school bag"
+      },
+      "signature_expressions": ["relieved_grateful_smile", "playful_teasing_wink"],
+      "locked_ref_image": null
+    },
+    {
+      "id": "sato_genichiro",
+      "name_zh": "示例老匠师 H",
+      "name_en": "Master H",
+      "role": "72岁复古相机修缮师 · 合成示例配角",
+      "immutable_identity_tags": "1boy, old_man, 72yo japanese vintage camera shop master, neat white hair and trimmed moustache, round wire-frame reading glasses, kind craftsman demeanor",
+      "palette_hex": {
+        "hair": "#DCDFE4",
+        "cardigan": "#4A4036"
+      },
+      "outfits": {
+        "camera_master": "dark brown wool vest over collared shirt, white cotton inspection gloves"
+      },
+      "signature_expressions": ["nostalgic_kind_smile", "impressed_maritime_compass_appraisal"],
+      "locked_ref_image": null
+    }
+  ],
+  "signature_props": [
+    {
+      "id": "grandpa_silver_halide_slr",
+      "name": "复古机械胶片单反与琥珀镀膜大光圈镜头（示例器物）",
+      "visual_tags": "vintage 1970s silver-and-black all-metal 35mm mechanical SLR camera, subtle warm brassing on top prism edges, detached and mounted 55mm f/1.2 metal prime lens showing deep amber-violet multicoating reflection, worn brown leather strap"
+    },
+    {
+      "id": "showa_brass_gooseneck_lamp",
+      "name": "木质工作台与复古黄铜鹅颈台灯（示例器物）",
+      "visual_tags": "cramped antique shop backroom 60cm wooden workbench, restored Showa polished brass gooseneck desk lamp casting warm 2700k amber light pool over matte black velvet cloth, folded white card reflector, micro polishing wheel"
+    },
+    {
+      "id": "vintage_silver_flute",
+      "name": "复古镀银长笛与暮色窗台乐谱（示例器物）",
+      "visual_tags": "gleaming restored vintage silver-plated concert flute resting diagonally across aged musical score sheet on wooden windowsill bathed in golden sunset backlight, deep-blue velvet hard case nearby"
+    },
+    {
+      "id": "showa_brass_compass",
+      "name": "柚木盒船用黄铜液体罗盘（示例器物）",
+      "visual_tags": "vintage Showa maritime brass gimbaled liquid compass inside aged teakwood box with brass corner brackets and dark green velvet lining, crystal-clear damping fluid, crisp black-and-white north dial"
+    },
+    {
+      "id": "umimachi_photo_ledger",
+      "name": "牛皮纸手工样片相册（示例器物）",
+      "visual_tags": "thick kraft-paper handmade album notebook open on wooden table, miniature glossy photograph print mounted on left page with corner tabs, neat fountain-pen grid lines on right page, brass ballpoint pen alongside"
+    }
+  ]
+}

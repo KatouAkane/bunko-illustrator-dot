@@ -1,0 +1,4 @@
+# Mirrors Dot Gate and the portable Pillow / NumPy / SciPy pipeline.
+Pillow
+numpy
+scipy

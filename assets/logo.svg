@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Bunko Illustrator Logo">
+  <defs>
+    <linearGradient id="bgCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1A263D"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6D08A"/>
+      <stop offset="100%" stop-color="#D49B4B"/>
+    </linearGradient>
+    <pattern id="halftone" x="0" y="0" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <circle cx="6" cy="6" r="2.2" fill="#F8FAFC" fill-opacity="0.22"/>
+    </pattern>
+  </defs>
+  <!-- 10% outer safe margin (26px on 256px canvas) for clean rendering on light & dark themes -->
+  <rect x="26" y="26" width="204" height="204" rx="34" fill="url(#bgCard)" stroke="#F6D08A" stroke-width="4.5"/>
+
+  <!-- Bunkobon book silhouette on left-center -->
+  <rect x="58" y="54" width="104" height="148" rx="10" fill="#FBF8F1" stroke="#0F172A" stroke-width="3"/>
+  <!-- Book spine stripe -->
+  <rect x="58" y="54" width="22" height="148" rx="6" fill="#233759"/>
+  <line x1="80" y1="56" x2="80" y2="200" stroke="#D49B4B" stroke-width="2.5"/>
+
+  <!-- Screentone illustration panel inside bunko page -->
+  <rect x="90" y="68" width="60" height="72" rx="5" fill="#1E293B"/>
+  <rect x="90" y="68" width="60" height="72" rx="5" fill="url(#halftone)"/>
+  <!-- Horizon & sun/shutter arc inside illustration frame -->
+  <circle cx="132" cy="90" r="10" fill="url(#goldAccent)"/>
+  <path d="M90 124 Q112 106 130 118 T150 114 L150 140 L90 140 Z" fill="#38BDF8" fill-opacity="0.88"/>
+
+  <!-- Bunko obi (belly band) at bottom of book -->
+  <rect x="86" y="152" width="70" height="34" rx="4" fill="url(#goldAccent)"/>
+  <line x1="96" y1="164" x2="146" y2="164" stroke="#1A263D" stroke-width="3.5" stroke-linecap="round"/>
+  <line x1="96" y1="175" x2="132" y2="175" stroke="#1A263D" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- G-pen / Illustrator nib overlapping right side -->
+  <g transform="translate(174 128) rotate(24)">
+    <path d="M0 -48 L20 4 L12 46 L-12 46 L-20 4 Z" fill="#F8FAFC" stroke="#0F172A" stroke-width="3.5" stroke-linejoin="round"/>
+    <line x1="0" y1="-46" x2="0" y2="2" stroke="#1A263D" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="0" cy="7" r="4.5" fill="#D49B4B"/>
+    <rect x="-14" y="44" width="28" height="12" rx="3" fill="#D49B4B" stroke="#0F172A" stroke-width="2.5"/>
+  </g>
+</svg>

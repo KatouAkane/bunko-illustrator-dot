@@ -1,0 +1,211 @@
+{
+  "schema_version": "1.0.0",
+  "source": "dsh-plugin-comfy-scratch/src/shared/model-packs.ts",
+  "pack_count": 14,
+  "rx9070xt_defaults": {
+    "illustrious_default_pack": "illustrious_xl_v20",
+    "krea2_default_pack": "krea2_turbo_fp8",
+    "vae_tile_size": 512,
+    "vae_tile_overlap": 64,
+    "vae_temporal_size": 64,
+    "vae_temporal_overlap": 8,
+    "krea2_locked_cfg": 1.0,
+    "batch_size": 1,
+    "concurrency": 1
+  },
+  "packs": [
+    {
+      "packId": "illustrious_xl_v20",
+      "category": "anime_illustration",
+      "arch": "illustrious",
+      "titleZh": "Illustrious XL v2.0 · 全能二次元旗舰",
+      "subtitleZh": "厚涂光影、精细人体与高稳定 Danbooru 标签响应的综合标杆底座",
+      "minVramGbRecommended": 6,
+      "canvasBinding": {
+        "arch": "illustrious",
+        "ckptName": "Illustrious-XL-v2.0.safetensors",
+        "recommendedSteps": 24,
+        "recommendedCfg": 5.5
+      }
+    },
+    {
+      "packId": "noobai_xl_v11",
+      "category": "anime_illustration",
+      "arch": "illustrious",
+      "titleZh": "NoobAI-XL Eps v1.1 · 高上限同人/画师串神器",
+      "subtitleZh": "社区人气极高的进阶动漫底座，角色还原度、多画风融合与复杂构图表现突出",
+      "minVramGbRecommended": 6,
+      "canvasBinding": {
+        "arch": "illustrious",
+        "ckptName": "NoobAI-XL-v1.1.safetensors",
+        "recommendedSteps": 26,
+        "recommendedCfg": 5.0
+      }
+    },
+    {
+      "packId": "animagine_xl_40",
+      "category": "anime_illustration",
+      "arch": "illustrious",
+      "titleZh": "Animagine XL 4.0 Opt · 清新日系赛璐璐番剧风",
+      "subtitleZh": "通透干净的日漫番剧色彩与新海诚式云海光影，新手零复杂调参即可直出壁纸",
+      "minVramGbRecommended": 6,
+      "canvasBinding": {
+        "arch": "illustrious",
+        "ckptName": "Animagine-XL-4.0-Opt.safetensors",
+        "recommendedSteps": 25,
+        "recommendedCfg": 5.0
+      }
+    },
+    {
+      "packId": "juggernaut_xl_v11",
+      "category": "photoreal_oriental",
+      "arch": "illustrious",
+      "titleZh": "Juggernaut XL v11 · 好莱坞电影写实全能王",
+      "subtitleZh": "全球装机量最高的商业摄影、电影剧照、建筑空间与产品写实底座，8G 卡免换页秒出",
+      "minVramGbRecommended": 6,
+      "canvasBinding": {
+        "arch": "illustrious",
+        "ckptName": "Juggernaut-XL-v11.safetensors",
+        "recommendedSteps": 26,
+        "recommendedCfg": 4.5
+      }
+    },
+    {
+      "packId": "realvis_xl_v50",
+      "category": "photoreal_oriental",
+      "arch": "illustrious",
+      "titleZh": "RealVisXL V5.0 · 真实肤质人像与街拍标杆",
+      "subtitleZh": "专注毛孔级真实人像肤质、胶片自然光抓拍与时尚棚拍，告别 AI 塑料磨皮感",
+      "minVramGbRecommended": 6,
+      "canvasBinding": {
+        "arch": "illustrious",
+        "ckptName": "RealVisXL_V5.0_fp16.safetensors",
+        "recommendedSteps": 25,
+        "recommendedCfg": 4.5
+      }
+    },
+    {
+      "packId": "helloworld_xl_70",
+      "category": "photoreal_oriental",
+      "arch": "illustrious",
+      "titleZh": "LEOSAM HelloWorld XL 7.0 · 东方审美与国风写实",
+      "subtitleZh": "国内社区口碑代表底座，针对亚洲人像骨相、汉服非遗、中式园林与人文纪实深度优化",
+      "minVramGbRecommended": 6,
+      "canvasBinding": {
+        "arch": "illustrious",
+        "ckptName": "LEOSAM_HelloWorldXL_v7.0.safetensors",
+        "recommendedSteps": 26,
+        "recommendedCfg": 5.0
+      }
+    },
+    {
+      "packId": "dreamshaper_xl_lightning",
+      "category": "fast_concept",
+      "arch": "illustrious",
+      "titleZh": "DreamShaper XL Lightning · 极速奇幻原画与概念设计",
+      "subtitleZh": "6~8 步闪电出图，兼顾奇幻游戏场景、国风厚涂与 2.5D 概念草图，低显存轻薄本利器",
+      "minVramGbRecommended": 6,
+      "canvasBinding": {
+        "arch": "illustrious",
+        "ckptName": "DreamShaperXL_Lightning.safetensors",
+        "recommendedSteps": 8,
+        "recommendedCfg": 2.0
+      }
+    },
+    {
+      "packId": "krea2_turbo_nvfp4",
+      "category": "multimodal_llm",
+      "arch": "krea2",
+      "titleZh": "Krea 2 Turbo (NVFP4) · RTX 50系硬件加速写真",
+      "subtitleZh": "专为 NVIDIA Blackwell (RTX 5070/5080/5090) 打造的 4-bit 硬件加速自然语言电影写真三件套",
+      "minVramGbRecommended": 8,
+      "canvasBinding": {
+        "arch": "krea2",
+        "unetName": "krea2_turbo_nvfp4.safetensors",
+        "weightDtype": "default",
+        "clipName": "qwen3vl_4b_fp8_scaled.safetensors",
+        "vaeName": "qwen_image_vae.safetensors",
+        "recommendedSteps": 12,
+        "recommendedCfg": 1.0
+      }
+    },
+    {
+      "packId": "krea2_turbo_gguf_q4km",
+      "category": "multimodal_llm",
+      "arch": "krea2",
+      "titleZh": "Krea 2 Turbo (GGUF Q4_K_M) · 6G/8G 全显卡低显存量化版",
+      "subtitleZh": "专为 6G/8G 主流显卡（RTX 30/40系、AMD RX 6000/7000系）打造的 GGUF 4-bit 量化多模态底座，与 Krea 2 共享 CLIP/VAE（需启用 ComfyUI-GGUF 扩展）",
+      "minVramGbRecommended": 6,
+      "canvasBinding": {
+        "arch": "krea2",
+        "unetName": "krea2_turbo_q4_k_m.gguf",
+        "weightDtype": "default",
+        "clipName": "qwen3vl_4b_fp8_scaled.safetensors",
+        "vaeName": "qwen_image_vae.safetensors",
+        "recommendedSteps": 12,
+        "recommendedCfg": 1.0
+      }
+    },
+    {
+      "packId": "krea2_turbo_fp8",
+      "category": "multimodal_llm",
+      "arch": "krea2",
+      "titleZh": "Krea 2 Turbo (FP8) · 满血自然语言电影光影",
+      "subtitleZh": "面向 RX 9070 XT 16G 与 12G+ N卡的满血自然语言美学底座（B站 @黑鹤001 同款热门生态）",
+      "minVramGbRecommended": 12,
+      "canvasBinding": {
+        "arch": "krea2",
+        "unetName": "krea2_turbo_fp8_scaled.safetensors",
+        "weightDtype": "default",
+        "clipName": "qwen3vl_4b_fp8_scaled.safetensors",
+        "vaeName": "qwen_image_vae.safetensors",
+        "recommendedSteps": 12,
+        "recommendedCfg": 1.0
+      }
+    },
+    {
+      "packId": "qwen_image_fp8",
+      "category": "multimodal_llm",
+      "arch": "krea2",
+      "titleZh": "Qwen-Image (FP8) · 原生中文海报与精准文字渲染",
+      "subtitleZh": "与 Krea 2 零字节共享 Qwen3VL CLIP 与 VAE，擅长复杂中文提示词理解、电商海报与中英文字直出",
+      "minVramGbRecommended": 12,
+      "canvasBinding": {
+        "arch": "krea2",
+        "unetName": "qwen_image_fp8_e4m3fn.safetensors",
+        "weightDtype": "fp8_e4m3fn",
+        "clipName": "qwen3vl_4b_fp8_scaled.safetensors",
+        "vaeName": "qwen_image_vae.safetensors",
+        "recommendedSteps": 16,
+        "recommendedCfg": 1.0
+      }
+    },
+    {
+      "packId": "controlnet_union_sdxl_promax",
+      "category": "controlnet_models",
+      "arch": "illustrious",
+      "titleZh": "ControlNet Union ProMax (SDXL 一合一全能控图)",
+      "subtitleZh": "单个 .safetensors 通吃 Illustrious / NoobAI / Juggernaut 的骨骼姿态、Canny 线稿、景深与涂鸦控图",
+      "minVramGbRecommended": 6,
+      "canvasBinding": {}
+    },
+    {
+      "packId": "controlnet_union_krea_flux_fp8",
+      "category": "controlnet_models",
+      "arch": "krea2",
+      "titleZh": "Union ControlNet Pro FP8（Krea 2 上游待确认·暂缓推荐）",
+      "subtitleZh": "当前上游仓库仅提供 FLUX.1-dev 架构权重，尚未确认官方 Krea 2 专属 ControlNet 实体与摘要，已暂缓自动推荐",
+      "minVramGbRecommended": 12,
+      "canvasBinding": {}
+    },
+    {
+      "packId": "essential_upscale_vae_kit",
+      "category": "essential_kit",
+      "arch": "universal",
+      "titleZh": "4x 超分双模型 + SDXL 防黑图 VAE 增强微包",
+      "subtitleZh": "含 4x-UltraSharp（写实超分）、4x-AnimeSharp（二次元超分）与 sdxl_vae_fp16fix（防溢出黑图）",
+      "minVramGbRecommended": 4,
+      "canvasBinding": {}
+    }
+  ]
+}
