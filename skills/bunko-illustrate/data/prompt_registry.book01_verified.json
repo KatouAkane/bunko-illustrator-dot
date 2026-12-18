@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0.0",
+  "registry_id": "akane_bunko_book01_verified_prompt_registry",
+  "updated_at": "2026-12-12",
+  "design_principles": [
+    "1. ZERO raw BREAK strings in vanilla CLIPTextEncode; use smZ CLIPTextEncode++ (mean_normalization=true) or physical ConditioningConcat + AttentionCouplePPM.",
+    "2. Escape literal parentheses in Danbooru artist/character tags (e.g., artist:ask \\(askzy\\)) and replace tag underscores with spaces.",
+    "3. Keep NoobAI-Vpred weights in [0.20, 1.15]; avoid 8k/photorealistic/absurdres that destroy 50% cold-press watercolor paper negative space.",
+    "4. Keep NoobAI negative prompts lean (<38 tokens: Laxhar 15-word base + targeted scene guards); keep FLUX.1-Fill / Kontext negative prompts strictly empty (0 tokens).",
+    "5. Strip 100% of face/eyes/hair/skirt tokens inside CropAndStitch 1024x1024 local hand/collar/prop patches.",
+    "6. Fence z-tipo-extension strictly to pure background/environment tag lookup; never allow TIPO to mutate character_slots or wardrobe_slots."
+  ],
+  "engines": {
+    "noobai_vpred_10": {
+      "ckpt_name": "NoobAI-XL-Vpred-v1.0.safetensors",
+      "vae_name": "sdxl_vae_fp16fix.safetensors",
+      "sampling": {
+        "mode": "v_prediction",
+        "zsnr": true,
+        "sampler_name": "euler",
+        "scheduler": "normal",
+        "steps": 30,
+        "cfg": 4.1,
+        "rescale_cfg": 0.70
+      },
+      "quality_prefix": "very awa, masterpiece, best quality, newest, year 2024, highres, safe",
+      "style_heads": {
+        "v6_70d_30b_artbook": "japanese literary light novel artbook illustration, (artist:oguchi:0.38), (artist:loundraw:0.45), (artist:fuumi:0.33), (artist:ask \\(askzy\\):0.30), (artist:hiten:0.10), (artist:u35:0.10), traditional media, faux traditional media, watercolor (medium), transparent watercolor, soft watercolor wash, wet on wet watercolor bleed, colored pencil (medium), natural graphite and warm dark-sepia pencil lineart, varying line weight, sketching, bright airy diagonal morning sunlight, sunlit translucent hair strands, subtle pale ice-blue and warm ivory watercolor wash halo fading into generous clean cold-press cotton watercolor paper negative space",
+        "v6_50d_50b_equilibrium": "japanese literary light novel illustration, (artist:loundraw:0.48), (artist:fuumi:0.35), (artist:oguchi:0.27), (artist:u35:0.21), (artist:ask \\(askzy\\):0.21), (artist:hiten:0.14), (artist:imigimuru:0.12), traditional media, watercolor (medium), transparent watercolor, soft wet-edge watercolor wash, wet on wet watercolor bleed, colored pencil (medium), delicate warm sepia-graphite pencil lineart, varying line weight, sketching, dreamy diagonal morning sunlight backlight, sunlit translucent hair tips, subtle pale ice-blue morning wash vignette fading into clean cold-press off-white watercolor paper negative space",
+        "s3_h4_watercolor": "japanese literary light novel illustration, (artist:loundraw:0.48), (artist:fuumi:0.38), (artist:u35:0.38), (artist:imigimuru:0.28), (artist:ask \\(askzy\\):0.20), traditional media, transparent watercolor (medium), soft wet-edge two-tone watercolor wash, crisp warm dark-sepia colored pencil structural lineart, varying line weight, bright airy diagonal morning sunlight, generous clean cold-press off-white watercolor paper negative space",
+        "bunko_monochrome": "monochrome, greyscale, japanese light novel monochrome insert illustration, (artist:loundraw:0.42), (artist:imigimuru:0.36), traditional ink and G-pen lineart, varying line weight, tsuyabeta glossy solid black hair with crisp white ink highlights, clean pure white paper background, high contrast",
+        "manga_panel_bw": "monochrome, greyscale, serialized japanese manga panel, crisp G-pen and maru-pen ink lineart, tsuyabeta black hair highlights, clean white skin and shirt, expressive manga framing"
+      },
+      "negative_base": "nsfw, worst quality, old, early, low quality, lowres, signature, watermark, username, text, logo, bad anatomy, bad hands, mutated hands, extra digits, fewer digits",
+      "negative_guards": {
+        "hayakawa_canon": "purple hair, blue hair, hair ribbon, hair bow, hairpin, sailor collar, necktie, buttoned cardigan, cardigan pockets, short-sleeve cardigan, 3d, cgi, vrm, glossy plastic skin, airbrushed, thick black outline, chibi, round babyface, stiff mugshot",
+        "slr_and_hands": "rangefinder camera, rectangular viewfinder window, oversized camera, giant hands, splayed claw fingers, stiff fingers, fused fingers, deformed thumb",
+        "collar_local": "face, eyes, hair ribbon, necktie, sailor collar, buttoned cardigan, blurry emblem, cyan ribbon",
+        "bunko_mono": "color, colorful, watercolor wash, muddy grey skin, dirty grey background, blurry smudge"
+      }
+    },
+    "flux1_fill_dev": {
+      "flux_guidance": 30.0,
+      "cfg": 1.0,
+      "steps": 28,
+      "negative_prompt": ""
+    }
+  },
+  "characters": {
+    "hayakawa_sumino": {
+      "triggers": {
+        "id_core": "1girl, solo, 15yo slender japanese high school freshman girl, clear deep violet-indigo eyes, layered glassy sapphire-violet irises, calm flat upper eyelids, subtle lower-lash ink dots, gentle poised expression, solid charcoal-black long straight hair",
+        "default_hair": "asymmetrical hair, neat airy sunlit bangs, hair tucked behind exposed left ear, long straight right sidelock covering right ear"
+      },
+      "regional_attention_couples": {
+        "viewer_left_hair_cover": "long straight solid charcoal-black hair sidelock hanging smoothly over cheek covering ear, ear hidden",
+        "viewer_right_ear_tuck": "solid charcoal-black hair neatly tucked behind exposed ear, delicate human ear visible, clean jawline",
+        "viewer_right_collar_pin": "crisp white pointed shirt collar tip with tiny cyan enamel circle freshman pin",
+        "center_flat_navy_ribbon": "flat 1.8cm wide deep-navy school ribbon bow tied neatly at top shirt button"
+      },
+      "wardrobe_slots": {
+        "summer_uniform": {
+          "tier": "level1_permanent_lora",
+          "tags": "crisp white pointed-collar short-sleeve school shirt tucked into skirt waist, tiny cyan circle freshman pin on collar tip, flat deep-navy school neck ribbon bow, open unbuttoned pale cool-grey thin smooth knit summer cardigan without pockets, cardigan sleeves symmetrically pushed up slightly above slender bare wrists, deep-navy knee-length pleated school skirt, white socks, black loafers"
+        },
+        "hoodie_visit": {
+          "tier": "level2_outfit_card_kontext",
+          "tags": "oversized washed pale-grey zip hoodie worn open with hood down around collar, white school shirt collar and flat deep-navy ribbon bow peeking out, dark canvas school bag"
+        },
+        "weekend_mishima": {
+          "tier": "level2_outfit_card_kontext",
+          "tags": "clean pale-blue cotton-linen long-sleeve collared shirt, dark grey waterproof camera messenger bag strapped diagonally across chest, modest deep-navy midi skirt, white canvas sneakers"
+        }
+      }
+    }
+  },
+  "props_bank": {
+    "grandpa_silver_halide_slr": {
+      "tier": "tier1_permanent_lora",
+      "hand_to_face_ratio_lock": [0.72, 0.75],
+      "finger_width_to_length_lock": [0.17, 0.19],
+      "real_ref_finger_slimming_factor": 0.83,
+      "slr_width_to_face_ratio_lock": [0.81, 0.87],
+      "local_hand_25x_pencil_detailer_tags": "close-up of petite slender bare porcelain-fair wrists and delicate tapered five-finger schoolgirl hands holding compact vintage 1970s matte-black all-metal 35mm mechanical SLR camera, crisp sharpened warm dark-sepia colored-pencil contour lineart, clear distinct finger separation gaps, zero blurry finger fusion, smooth slender phalanx curves without thick knuckle bulges, subtle delicate fingernail arc highlights, soft pale-peach fingertip blush, clean two-tone transparent watercolor skin shading, pointed central matte-black pentaprism, single warm amber lens coating reflection",
+      "noobai_standalone_tags": "solo object study, no humans, 35-degree three-quarter studio product illustration, vintage 1970s matte-black all-metal 35mm mechanical SLR camera, pointed central pentaprism housing, subtle warm brassing on top prism edges and film advance lever, tiny red shutter lock dot, matte-black 49mm round screw-in metal lens hood, 55mm f/1.2 prime lens showing single warm amber multicoating reflection, worn dark-brown thin leather camera strap with metal triangle split rings",
+      "flux_fill_local_hold_nl": "Close-up of a slender 15-year-old Japanese schoolgirl's bare wrists and natural relaxed five-finger hands cradling a compact 1970s matte-black all-metal 35mm mechanical SLR camera with a pointed central pentaprism, subtle brass edge wear, a round matte-black metal lens hood, and a single warm amber lens reflection, attached to a thin dark-brown leather neck strap. Her left palm gently supports the metal camera baseplate and lower lens barrel from underneath with middle and ring fingers softly grouped together and subtle natural fingertip flesh compression; her right hand wraps the right camera grip lightly with the index finger resting relaxed beside the top shutter button and thumb behind the advance lever. Soft bright morning daylight, pale cool-grey thin knit cardigan cuffs pushed slightly above slender wrists.",
+      "noobai_local_hold_tags": "close-up of slender bare wrists and natural relaxed five-finger hands holding compact vintage 1970s matte-black mechanical 35mm SLR camera, pointed central pentaprism, subtle warm brassing on prism edges, round matte-black metal lens hood, single warm amber lens coating reflection, thin dark-brown leather camera strap, pale cool-grey thin knit cardigan cuffs"
+    },
+    "showa_brass_gooseneck_lamp": {
+      "tier": "tier2_prop_card_kontext",
+      "noobai_standalone_tags": "solo object study, no humans, restored Showa polished brass gooseneck desk lamp casting warm 2700k amber light pool over matte black velvet workbench cloth"
+    },
+    "showa_brass_compass": {
+      "tier": "tier2_prop_card_kontext",
+      "noobai_standalone_tags": "solo object study, no humans, vintage Showa maritime brass gimbaled liquid compass inside aged teakwood box with brass corner brackets and dark green velvet lining"
+    },
+    "vintage_silver_flute": {
+      "tier": "tier2_prop_card_kontext",
+      "noobai_standalone_tags": "solo object study, no humans, gleaming restored vintage silver-plated concert flute resting diagonally on aged musical score sheet"
+    },
+    "umimachi_photo_ledger": {
+      "tier": "tier2_prop_card_kontext",
+      "noobai_standalone_tags": "solo object study, no humans, thick kraft-paper handmade photo album ledger open with mounted miniature print and fountain-pen grid lines"
+    }
+  }
+}

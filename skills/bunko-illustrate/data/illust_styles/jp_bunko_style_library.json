@@ -1,0 +1,255 @@
+{
+  "schema_version": "1.0.0",
+  "library_id": "akane_jp_bunko_style_library",
+  "title_zh": "茜色文库 · 日本轻小说插画风格与混调配方永久专库",
+  "updated_at": "2026-12-10",
+  "anti_manhwa_global_guardrails": {
+    "mandatory_head_to_body_ratio": "6.6~6.9 heads tall (authentic 15-16yo Japanese high school light-novel heroine proportion)",
+    "mandatory_two_stage_detailer": {
+      "full_body_face_crop_hires": {
+        "crop_size": 320,
+        "upscale_to": 1024,
+        "denoise": 0.45,
+        "purpose": "Eliminates 12px full-body blurry slit-eyes; renders portrait-grade multi-layered glassy Japanese light-novel irises and soft brown eyelashes"
+      },
+      "full_body_hand_crop_hires": {
+        "crop_size": 320,
+        "upscale_to": 1024,
+        "denoise": 0.46,
+        "purpose": "Eliminates splayed eagle-claw full-body hands; enforces relaxed gently-curved 5-finger schoolgirl acting"
+      }
+    },
+    "global_anti_manhwa_negative_tags": "nsfw, cleavage, breasts, open shirt, unbuttoned shirt, bare chest, manhwa, webtoon, korean comic, chinese manhua, adult woman, mature office lady, tall runway model, 8 heads tall, long narrow face, long philtrum, sharp pointy chin, small narrow slit eyes, deadpan cold eyes, harsh black ink outline, thick black lineart, brown hair, green hair, amber eyes, red ribbon, pink ribbon, sailor collar, plaid skirt, wooden table, drawing board, signature, watermark, artist name, splayed claw fingers, stiff t-pose, bad hands, extra fingers, fused fingers, mutated hands, worst quality, bad quality, lowres, text",
+    "chunk1_character_first_rule": "In SDXL/NoobAI, always place character & camera identity tags (black straight hair, violet eyes, white collared shirt, thin dark-blue neck ribbon, open pale-blue cardigan, holding black SLR camera with both hands) inside tokens 1..60 BEFORE style tags, and NEVER use the word 'unbuttoned' near 'shirt'."
+  },
+  "standalone_styles": [
+    {
+      "style_id": "S1_umimachi_airy_watercolor",
+      "name_zh": "S1 · 海街透明水彩青春日轻风",
+      "archetype_zh": "U35 × ふーみ (Fuumi) · 《白沙的水族馆》系海风透明水彩与棕褐彩铅柔睫毛",
+      "engine": {
+        "primary_ckpt": "NoobAI-XL-Vpred-v1.0.safetensors",
+        "sampling": "v_prediction_zsnr",
+        "rescale_cfg": 0.70,
+        "cfg": 4.0,
+        "steps": 28,
+        "sampler": "euler",
+        "scheduler": "normal"
+      },
+      "style_tags": "very awa, masterpiece, best quality, newest, year 2024, japanese light novel illustration, (artist:u35:0.58), (artist:fuumi:0.52), (artist:fly_(flyers):0.28), traditional media, watercolor (medium), transparent watercolor, soft watercolor wash, colored pencil (medium), warm sepia brown pencil lineart, delicate soft eyelashes, bright airy seaside morning sunlight, high key lighting, lively youthful 15yo japanese schoolgirl charm, soft rosy blush on cheeks and fingertips, luminous multi-layered glassy periwinkle-violet eyes, clear catchlights, clean cotton watercolor paper negative space",
+      "eye_and_hand_focus_tags": "expressive clear glassy violet-indigo irises with soft upper shadow and lower watercolor rim glow, warm brown colored-pencil upper eyelashes, delicate slender fingers gently curved in natural candid schoolgirl motion"
+    },
+    {
+      "style_id": "S2_odo_campus_bunko",
+      "name_zh": "S2 · 王道校园青春日轻风",
+      "archetype_zh": "伊右群 (Imigimuru) × Fly · 《败犬女主太多了！》系鲜活灵动大眼与明快日轻插画",
+      "engine": {
+        "primary_ckpt": "NoobAI-XL-v1.1.safetensors",
+        "sampling": "eps",
+        "cfg": 4.8,
+        "steps": 28,
+        "sampler": "euler",
+        "scheduler": "sgm_uniform"
+      },
+      "style_tags": "masterpiece, best quality, newest, year 2024, official japanese light novel bunko illustration, (artist:imigimuru:0.62), (artist:fly_(flyers):0.46), (artist:u35:0.26), vibrant youthful anime light novel coloring, crisp delicate dark-brown lineart, soft cel shading with airy watercolor highlights, bright sunny campus atmosphere, energetic youthful high school girl appeal, big expressive sparkling violet-blue anime eyes, crisp hair strand highlights, subtle cute rosy cheek blush, clean light airy background",
+      "eye_and_hand_focus_tags": "bright expressive japanese light novel eyes, crisp jewel-like layered violet irises with lively white catchlight, cute youthful eyelash curve, natural expressive schoolgirl hands"
+    },
+    {
+      "style_id": "S3_cinematic_bungei_film",
+      "name_zh": "S3 · 素淡文艺轻文学电影风",
+      "archetype_zh": "loundraw × Hiten · 《我想吃掉你的胰脏》系柔光空气感与极细淡铅笔线",
+      "engine": {
+        "primary_ckpt": "NoobAI-XL-Vpred-v1.0.safetensors",
+        "sampling": "v_prediction_zsnr",
+        "rescale_cfg": 0.68,
+        "cfg": 3.9,
+        "steps": 28,
+        "sampler": "euler",
+        "scheduler": "normal"
+      },
+      "style_tags": "very awa, masterpiece, best quality, newest, year 2024, japanese literary light novel cover art, (artist:loundraw:0.64), (artist:hiten:0.42), (artist:fuumi:0.30), transparent watercolor wash, ultra-fine faint graphite pencil lineart, broken sunlit edges, dreamy atmospheric morning backlight, translucent hair strands catching sunlight, gentle poetic nostalgic youth vibe, soft dewy violet eyes, airy pastel palette, generous white paper breathing space",
+      "eye_and_hand_focus_tags": "gentle dewy translucent violet eyes bathed in soft morning light, ultra-fine delicate brown-grey eyelashes, graceful slender fingers in quiet poetic motion"
+    }
+  ],
+  "hybrid_recipes": [
+    {
+      "style_id": "H1_watercolor_x_odo_eyes",
+      "name_zh": "H1 · 黄金混调：海街水彩笔触 (60%) × 王道日轻灵动眼 (40%)",
+      "components": ["S1_umimachi_airy_watercolor:0.60", "S2_odo_campus_bunko:0.40"],
+      "rationale_zh": "用 NoobAI Eps v1.1 彻底杜绝 V-Pred 黑硬焦线，将 U35/Fuumi 的手绘透明水彩纸感与《败犬女主》伊右群/Fly 的正宗日轻少女水润灵动眼型合二为一",
+      "engine": {
+        "primary_ckpt": "NoobAI-XL-v1.1.safetensors",
+        "sampling": "eps",
+        "cfg": 4.6,
+        "steps": 28,
+        "sampler": "euler",
+        "scheduler": "sgm_uniform"
+      },
+      "style_tags": "masterpiece, best quality, newest, year 2024, japanese light novel illustration, (artist:u35:0.52), (artist:imigimuru:0.46), (artist:fuumi:0.44), (artist:fly_(flyers):0.34), traditional media, transparent watercolor wash, colored pencil (medium), soft warm-brown colored pencil lineart, bright airy morning sunlight, high key, youthful vibrant 15yo japanese high school girl, expressive sparkling glassy periwinkle-violet light-novel eyes, soft rosy cheek and ear warmth, clean cotton watercolor paper negative space"
+    },
+    {
+      "style_id": "H2_lumina_to_noobai_dual_relay",
+      "name_zh": "H2 · V6同源双核接力：Neta-Lumina 16通道青春起稿 → NoobAI 水彩柔线精修",
+      "components": ["Neta-Lumina-v1.0 (stage1 structure & lively acting)", "S1+S2 NoobAI watercolor glaze (stage2 denoise=0.48)"],
+      "rationale_zh": "复刻 V6 窗边母本封神管线：先由 Gemma-2 + 16通道 VAE 的 Neta-Lumina 画出最具少女鲜活呼吸感的动态与自然十指握机结构，再交 NoobAI 覆上手绘透明水彩与棕褐彩铅肌理",
+      "engine": {
+        "stage1_ckpt": "neta-lumina-v1.0-all-in-one.safetensors",
+        "stage2_ckpt": "NoobAI-XL-v1.1.safetensors",
+        "stage2_denoise": 0.48,
+        "cfg": 4.5,
+        "steps": 26
+      },
+      "style_tags": "masterpiece, best quality, newest, year 2024, japanese light novel watercolor and colored pencil illustration, (artist:u35:0.48), (artist:fuumi:0.46), (artist:imigimuru:0.38), (artist:loundraw:0.34), transparent watercolor wash, soft sepia colored-pencil lineart, bright airy seaside morning light, youthful expressive glassy violet eyes, soft peach cheek blush, unpainted watercolor paper vignette"
+    },
+    {
+      "style_id": "H3_opensource_watercolor_lora_fusion",
+      "name_zh": "H3 · 开源日轻水彩 Style LoRA 加持混调版",
+      "components": ["Open-Source Illustrious/NoobAI Watercolor Style LoRA (0.62)", "H1_watercolor_x_odo_eyes"],
+      "rationale_zh": "挂载社区实测开源 NoobAI/Illustrious 传统水彩轻小说风格 LoRA 强化真实水彩水渍毛边与纸面留白，同时由伊右群/U35 画师串锁住青春日轻少女五官",
+      "engine": {
+        "primary_ckpt": "NoobAI-XL-v1.1.safetensors",
+        "style_lora_slot": "noobai_watercolor_anime_style.safetensors",
+        "style_lora_source": "Civitai 1019118 / ver 1143233 (Not Artists Styles for NoobAI-XL EPS 1.0 - Watercolor Anime)",
+        "style_lora_triggers": ["watercolor (medium)", "traditional media"],
+        "style_lora_strength": 0.58,
+        "cfg": 4.6,
+        "steps": 28
+      },
+      "style_tags": "masterpiece, best quality, newest, year 2024, japanese light novel illustration, watercolor (medium), traditional media, transparent watercolor, wet watercolor edge, soft colored pencil lineart, (artist:u35:0.46), (artist:imigimuru:0.44), (artist:fuumi:0.40), bright airy high-key sunlight, youthful 15yo japanese high school girl, sparkling clear glassy violet eyes, warm rosy cheeks, clean white watercolor paper background"
+    },
+    {
+      "style_id": "H4_trinity_bunko_equilibrium",
+      "name_zh": "H4 · 三合一均衡混调：海街水彩 (45%) × 王道灵动眼 (35%) × 电影逆光空气感 (20%)",
+      "components": ["S1_umimachi_airy_watercolor:0.45", "S2_odo_campus_bunko:0.35", "S3_cinematic_bungei_film:0.20"],
+      "rationale_zh": "集齐 U35 的透明水彩、伊右群的灵动日轻少女眼型与 loundraw 的晨光透发空气感，在商业日轻亲和力与轻文学高级画集感之间取黄金平衡点",
+      "engine": {
+        "primary_ckpt": "NoobAI-XL-Vpred-v1.0.safetensors",
+        "sampling": "v_prediction_zsnr",
+        "rescale_cfg": 0.70,
+        "cfg": 4.0,
+        "steps": 28,
+        "sampler": "euler",
+        "scheduler": "normal"
+      },
+      "style_tags": "very awa, masterpiece, best quality, newest, year 2024, japanese light novel illustration, (artist:u35:0.48), (artist:imigimuru:0.42), (artist:fuumi:0.40), (artist:loundraw:0.34), traditional media, transparent watercolor wash, soft sepia colored-pencil lineart, sunlit translucent hair tips, bright airy morning sunlight, high key, youthful lively 15yo japanese high school girl, clear sparkling layered violet-indigo eyes, soft peach blush, clean watercolor paper negative space"
+    },
+    {
+      "style_id": "SH_65_35_akane_signature",
+      "name_zh": "SH1 · S3(65%)×H4(35%) 茜色轻文学水彩黄金定妆配方",
+      "components": ["S3_cinematic_bungei_film:0.65", "H4_trinity_bunko_equilibrium:0.35"],
+      "rationale_zh": "总编钦定 S3>H4 主方向黄金配比：保留 loundraw 晨光微逆光空气感与恬静柔和日轻眉眼，融入 U35/Imigimuru 通透乌发与清脆五官，配 2.6K (1728x2592) 全躯干双瓦片/同源扩画超清全身管线",
+      "engine": {
+        "primary_ckpt": "NoobAI-XL-Vpred-v1.0.safetensors",
+        "sampling": "v_prediction_zsnr",
+        "rescale_cfg": 0.70,
+        "cfg": 3.85,
+        "steps": 28,
+        "fullbody_26k_pipeline": "dual_1280x1408_hires_tiles_or_portrait_outpaint_1728x2592"
+      },
+      "style_tags": "japanese literary light novel illustration, (artist:loundraw:0.52), (artist:fuumi:0.38), (artist:u35:0.34), (artist:imigimuru:0.24), (artist:hiten:0.18), transparent watercolor wash, ultra-fine warm brown-graphite pencil lineart, diagonal airy morning sunlight, sunlit translucent hair strands, clean off-white watercolor paper negative space"
+    },
+    {
+      "style_id": "SH_75_25_bungei_sunlight",
+      "name_zh": "SH2 · S3(75%)×H4(25%) 静谧晨光电影逆光偏重版",
+      "components": ["S3_cinematic_bungei_film:0.75", "H4_trinity_bunko_equilibrium:0.25"],
+      "engine": {
+        "primary_ckpt": "NoobAI-XL-Vpred-v1.0.safetensors",
+        "sampling": "v_prediction_zsnr",
+        "rescale_cfg": 0.70,
+        "cfg": 3.8
+      },
+      "style_tags": "japanese literary light novel illustration, (artist:loundraw:0.58), (artist:fuumi:0.36), (artist:hiten:0.24), (artist:u35:0.24), (artist:imigimuru:0.16), transparent watercolor wash, ultra-fine faint brown-graphite pencil lineart, dreamy diagonal morning sunlight backlight, soft poetic youth vibe, clean off-white watercolor paper negative space"
+    },
+    {
+      "style_id": "SH_60_40_canon_equilibrium",
+      "name_zh": "SH5 · S3(60%)×H4(40%) 原作真值轻文学水彩均衡定妆版",
+      "components": ["S3_cinematic_bungei_film:0.60", "H4_trinity_bunko_equilibrium:0.40"],
+      "rationale_zh": "介于 SH_65_35 端正骨相与 SH_50_50 清亮青春感之间的 60/40 黄金甜点，100% 绑定校园青春日常示例设定真值（米白夏服+青色一年级校章+深藏青扁带领结+#D8DCE3浅灰薄开衫+左耳拢发+黑漆露黄铜棱角70年代机械单反）与冷压水彩纸暖白呼吸底",
+      "engine": {
+        "primary_ckpt": "NoobAI-XL-Vpred-v1.0.safetensors",
+        "sampling": "v_prediction_zsnr",
+        "rescale_cfg": 0.70,
+        "cfg": 3.88,
+        "steps": 30
+      },
+      "style_tags": "very awa, masterpiece, best quality, newest, year 2024, japanese literary light novel illustration, (artist:loundraw:0.50), (artist:fuumi:0.38), (artist:u35:0.37), (artist:imigimuru:0.27), (artist:hiten:0.16), traditional media, transparent watercolor wash, ultra-fine warm sepia-graphite pencil lineart, diagonal airy morning sunlight, sunlit translucent hair strands, soft cold-press off-white watercolor paper breathing negative space"
+    },
+    {
+      "style_id": "SH_50_50_youth_clarity",
+      "name_zh": "SH3 · S3(50%)×H4(50%) 清亮青春微笑均衡版",
+      "components": ["S3_cinematic_bungei_film:0.50", "H4_trinity_bunko_equilibrium:0.50"],
+      "engine": {
+        "primary_ckpt": "NoobAI-XL-Vpred-v1.0.safetensors",
+        "sampling": "v_prediction_zsnr",
+        "rescale_cfg": 0.70,
+        "cfg": 3.9
+      },
+      "style_tags": "japanese light novel illustration, (artist:loundraw:0.45), (artist:u35:0.42), (artist:fuumi:0.38), (artist:imigimuru:0.34), (artist:hiten:0.14), traditional media, transparent watercolor wash, delicate sepia colored-pencil lineart, bright airy morning sunlight, crisp hair highlights, clean off-white watercolor paper negative space"
+    },
+    {
+      "style_id": "SH_S3_calm_seablue_thin_knit",
+      "name_zh": "SH4 · S3原味静谧海蓝调细平针薄开衫版",
+      "components": ["S3_cinematic_bungei_film:0.85", "H4_trinity_bunko_equilibrium:0.15"],
+      "engine": {
+        "primary_ckpt": "NoobAI-XL-Vpred-v1.0.safetensors",
+        "sampling": "v_prediction_zsnr",
+        "rescale_cfg": 0.70,
+        "cfg": 3.85
+      },
+      "style_tags": "japanese literary light novel illustration, (artist:loundraw:0.58), (artist:fuumi:0.36), (artist:hiten:0.24), (artist:u35:0.18), transparent watercolor wash, ultra-fine soft brown-graphite pencil lineart, calm tranquil seaside morning atmosphere, diagonal soft light beams, clean airy watercolor paper background"
+    }
+  ],
+  "illustrator_technique_profiles": [
+    {
+      "profile_id": "DB_70_30_SAKUGA_WATERCOLOR",
+      "name_zh": "黄金定本 · D(70%)骨线水彩 × B(30%)王道清爽钢笔作画派",
+      "ckpt": "NoobAI-XL-v1.1.safetensors",
+      "lora": "noobai_watercolor_anime_style.safetensors:0.26",
+      "artists": "(artist:imigimuru:0.60), (artist:u35:0.44), (artist:fly_(flyers):0.24)",
+      "line_and_color_habit": "弹性深棕钢笔实线锁紧指节折角/指甲面/硬尖翻领 + 水彩 LoRA 0.26 清透二分湿边淡彩（既不糊化指节细节，又不干瘪平涂）",
+      "hair_habit": "饱满圆润头包脸颅顶 + 清晰成束走线 + 细弧天使环高光 + 仅左耳拢发露耳（右颊垂修脸长鬓角）",
+      "face_habit": "15岁清秀鹅蛋脸 + 灵动微圆杏眼 + 深棕上睫 + 多层清透深紫绀双高光晶瞳",
+      "body_and_hand_habit": "6.8头身 + 1.85头宽窄肩 + 米白硬尖翻领短袖衬衫（禁水手领）+ 深藏青双翼扁带蝴蝶结 + 左领尖青色小校章 + #D8DCE3浅冷灰无袋超薄开衫露腕3cm + 实测手长=0.80×脸高单手1024px指节指甲精雕"
+    },
+    {
+      "profile_id": "D_HYBRID_BONE_WATERCOLOR",
+      "name_zh": "档案 D · 作画骨线×水彩淡彩折中派（伊右群/U35 结构骨线 + 开源水彩 Style LoRA）",
+      "ckpt": "NoobAI-XL-v1.1.safetensors",
+      "lora": "noobai_watercolor_anime_style.safetensors:0.46",
+      "line_and_color_habit": "深棕利落结构线锁紧锁骨/肩峰/五指骨点 + 冷压水彩纸二分湿边淡彩（正片叠底纸纹）",
+      "hair_habit": "自然饱满头包脸圆润颅顶 + 清晰成束走线 + 手绘细弧天使环高光 + 左耳拢发露耳",
+      "face_habit": "15岁鹅蛋脸 + 灵动微圆杏眼 + 深棕上睫 + 多层水彩宝石双高光紫绀瞳",
+      "body_and_hand_habit": "6.8头身 + 1.85头宽微溜窄肩（头颈肩连体1024px精修，禁抠头贴颈）+ 修长五指骨节"
+    },
+    {
+      "profile_id": "B_SAKUGA_DIRECTOR",
+      "name_zh": "档案 B · 王道日轻作画监督派（伊右群 Imigimuru × Fly）",
+      "ckpt": "NoobAI-XL-v1.1.safetensors",
+      "lora": null,
+      "line_and_color_habit": "清爽深棕弹性钢笔实线 + 明快日轻二分薄涂",
+      "hair_habit": "饱满圆润颅顶 + 爽利成束分缕 + 经典细弧天使环高光 + 左耳拢发",
+      "face_habit": "圆润灵动王道日轻眼 + 双眼皮褶 + 晶亮双高光宝石紫瞳",
+      "body_and_hand_habit": "6.8头身 + 清晰锁骨窄肩线 + 标准动画作画监督级五指骨节归纳"
+    },
+    {
+      "profile_id": "C_CINEMATIC_LIGHT",
+      "name_zh": "档案 C · 电影柔光空气派（loundraw × Hiten）",
+      "ckpt": "NoobAI-XL-Vpred-v1.0.safetensors",
+      "lora": null,
+      "line_and_color_habit": "极细浅灰铅笔飞白破线 + 晨光空气柔光色块",
+      "hair_habit": "圆润颅顶大块面 + 发梢斜阳半透明融光 + 左耳拢发",
+      "face_habit": "温和微弧杏眼 + 清透三层水彩紫瞳",
+      "body_and_hand_habit": "6.8头身 + 纤细颈柱微溜窄肩 + 清秀修长垂指"
+    },
+    {
+      "profile_id": "A_WATERCOLOR_LITERARY",
+      "name_zh": "档案 A · 轻文学透明水彩派（U35 × Fuumi）",
+      "ckpt": "NoobAI-XL-Vpred-v1.0.safetensors",
+      "lora": null,
+      "line_and_color_habit": "暖棕彩铅细线 + 二分透明水彩淡彩",
+      "hair_habit": "圆润颅顶大块面 + 柔和淡晕水彩受光带 + 左耳拢发",
+      "face_habit": "温和微弧杏眼 + 三层清透水彩紫绀瞳 + 单点干净高光",
+      "body_and_hand_habit": "6.8头身 + 微溜窄肩 + 指尖淡粉水彩血色"
+    }
+  ]
+}

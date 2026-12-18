@@ -1,0 +1,35 @@
+{
+  "profile_id": "dengeki_independent_template",
+  "tier": "tier_1b_cross_genre_independent",
+  "inherits": "core_de_ai_pipeline",
+  "publisher_mode": "电击文库出版社独立签约画师模式（大跨度题材专书专设）",
+  "version": "1.0.0",
+  "isolation_rules": {
+    "inherit_tier_1a_anime_face_bone": false,
+    "require_dedicated_book_visual_dna": true,
+    "independent_parameters": [
+      "base_checkpoint_and_architecture",
+      "head_to_body_proportion_scale",
+      "line_medium_and_edge_hardness",
+      "color_gamut_and_lighting_ratio",
+      "cover_typography_grid"
+    ]
+  },
+  "genre_blueprints": {
+    "eastern_xianxia_historical": {
+      "proportion": "7.8_heads",
+      "medium": "mineral_pigment_gongbi_ink_line",
+      "shadow_logic": "flat_mineral_wash_with_variable_calligraphic_ink"
+    },
+    "hardboiled_weird_suspense": {
+      "proportion": "7.5_heads_realistic",
+      "medium": "high_contrast_sumi_black_block_and_dry_nib",
+      "shadow_logic": "60_percent_solid_black_silhouette_occlusion"
+    },
+    "hard_scifi_industrial": {
+      "proportion": "7.5_heads",
+      "medium": "technical_isometric_cad_line_plus_matte_cel_planes",
+      "shadow_logic": "hard_directional_sunlight_zero_bloom"
+    }
+  }
+}

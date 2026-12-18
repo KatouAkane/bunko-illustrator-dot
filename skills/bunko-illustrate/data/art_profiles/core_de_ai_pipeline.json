@@ -1,0 +1,53 @@
+{
+  "profile_id": "core_de_ai_pipeline",
+  "tier": "layer_0_universal",
+  "version": "1.0.0",
+  "description": "全书种通用「去 AI 建造工序底座」（Universal Layer 0）：无论日轻、青春推理还是仙侠/硬科幻，统一执行先锁干净线稿、尺规三维透视几何、砍软喷枪改硬边分块、顶层色トレス溶线与零全图假噪点。",
+  "lineart_lock": {
+    "strategy": "lineart_first_two_pass",
+    "controlnet_model": "noob_sdxl_controlnet_lineart_anime.safetensors",
+    "strength": 0.80,
+    "start_percent": 0.0,
+    "end_percent": 0.80,
+    "top_layer_reink_multiply": true
+  },
+  "geometry_and_physics_rigor": {
+    "architecture_perspective": "mathematical_ruler_straight_vanishing_points",
+    "min_background_crisp_edge_pct": 8.0,
+    "mandatory_physical_checks": [
+      "garment_buttons_matched_with_buttonholes_and_placket",
+      "continuous_strap_routing_around_neck_to_metal_triangular_lugs",
+      "explicit_ten_finger_contact_and_gravity_support",
+      "orthographic_pentaprism_and_cylindrical_lens_coaxiality"
+    ]
+  },
+  "shading_and_surface_hygiene": {
+    "ban_soft_airbrush_gradients": true,
+    "max_soft_airbrush_grad_pct": 14.0,
+    "min_decisive_flat_wash_pct": 68.0,
+    "uniform_full_frame_noise_std": 0.0,
+    "negative_space_policy": "100_percent_clean_noise_free_paper"
+  },
+  "csp_post_finishing": {
+    "iro_trace_enabled": true,
+    "skin_line_warm_tint_hex": "#7A463E",
+    "hair_lit_line_tint_hex": "#5E586E",
+    "sunlit_crown_shoulder_line_dropout": 0.52,
+    "crevice_occlusion_ink_boost": 1.26
+  },
+  "banned_ai_tokens_negative": [
+    "airbrushed",
+    "soft gradient",
+    "semi-realistic thick impasto",
+    "melting lines",
+    "blurry background",
+    "bokeh fog",
+    "film grain",
+    "noise",
+    "chromatic aberration",
+    "glowing aura",
+    "text",
+    "watermark",
+    "logo"
+  ]
+}

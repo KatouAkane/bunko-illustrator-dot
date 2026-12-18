@@ -1,0 +1,46 @@
+{
+  "profile_id": "akane_bunko_cel_watercolor",
+  "tier": "tier_1a_studio_line",
+  "inherits": "core_de_ai_pipeline",
+  "studio_imprint": "AKANE BUNKO · 茜色文库（日轻 / 现代轻文学 / 青春日常推理共享画室线）",
+  "version": "1.0.0",
+  "shared_bone_dna": {
+    "base_checkpoints": [
+      "NoobAI-XL-v1.1.safetensors",
+      "NoobAI-XL-Vpred-v1.0.safetensors"
+    ],
+    "line_tool_character": "2B_tapered_pencil_ink_hybrid",
+    "eye_signature": {
+      "catchlight_angle_deg": -12.0,
+      "catchlight_fill_hex": "#FFFFFF",
+      "upper_iris_umbra": true,
+      "lower_iris_crescent_reflection": true,
+      "ban_concentric_wire_rings": true
+    }
+  },
+  "active_book_pack": {
+    "book_id": "sample-book",
+    "title": "海风透明淡彩合成示例",
+    "coloring_mode": "cel_watercolor_airy",
+    "paper_white_hex": "#FCFBF8",
+    "graphic_sea_breeze_block_hex": "#DCEBF2",
+    "single_warm_focal_accent_hex": "#D4883A",
+    "suisai_kyokai_water_edge": {
+      "enabled": true,
+      "rim_width_px": 1.5,
+      "rim_pigment_darkening": 0.085,
+      "rim_saturation_lift": 1.08
+    },
+    "optional_colored_pencil_hatching": {
+      "angle_deg": -52.0,
+      "default_opacity": 0.0,
+      "variant_4_opacity": 0.15,
+      "stroke_spacing_px": 5,
+      "apply_ strictly_inside_shadow_blocks": true
+    }
+  },
+  "sibling_coloring_packs": {
+    "noir_ink_hatching": "日常/本格推理分卷：高反差冷青灰一影 + 25% 钢笔交叉排线阴影",
+    "cinema_cel_dramatic": "群像戏剧/都市奇幻分卷：纯粹利落动画赛璐璐双层硬影 + 逆光轮廓光切割"
+  }
+}
